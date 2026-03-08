@@ -1,0 +1,9 @@
+body{
+  font-family: Arial, sans-serif;
+  background-color: palevioletred;
+  margin: 0;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
